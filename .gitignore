@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+.gradle-user-home/
+build/
+**/build/
+
+# Kotlin
+.kotlin/
+
+# Android Studio
+.idea/
+*.iml
+
+# Local machine config
+local.properties
+
+# Firebase / secrets
+app/google-services.json
+*.jks
+*.keystore
+keystore.properties
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
